@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="128" fill="#070c18"/>
+  <rect x="32" y="32" width="448" height="448" rx="96" fill="url(#bgGrad)" stroke="#1e2c48" stroke-width="4"/>
+  
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f192d"/>
+      <stop offset="100%" stop-color="#070c18"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Bus Body -->
+  <rect x="136" y="112" width="240" height="288" rx="40" fill="url(#cyanGrad)"/>
+  
+  <!-- Windshield -->
+  <rect x="160" y="144" width="192" height="96" rx="16" fill="#0b1120"/>
+  
+  <!-- Headlights -->
+  <circle cx="180" cy="336" r="18" fill="#ffffff"/>
+  <circle cx="332" cy="336" r="18" fill="#ffffff"/>
+  
+  <!-- Grille -->
+  <rect x="220" y="328" width="72" height="16" rx="6" fill="#0b1120"/>
+  
+  <!-- Wheels -->
+  <rect x="116" y="336" width="20" height="48" rx="8" fill="#0b1120"/>
+  <rect x="376" y="336" width="20" height="48" rx="8" fill="#0b1120"/>
+
+  <!-- Pulse Antenna / Signal Wave -->
+  <path d="M200 76 Q256 52 312 76" stroke="#38bdf8" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <circle cx="256" cy="92" r="8" fill="#38bdf8"/>
+</svg>
